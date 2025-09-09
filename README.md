@@ -54,10 +54,8 @@ This repository contains my solutions for **Homework 1** in CS5710 Machine Learn
 python linear_regression_gd_vs_closed_form.py
 ```
 
-### Option 2 – Jupyter Notebook
-```bash
-jupyter notebook homework1_solutions.ipynb
-```
+
+
 
 ---
 
